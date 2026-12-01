@@ -1,0 +1,22 @@
+services:
+  budget-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: budget-app
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+    environment:
+      - NODE_ENV=production
+      - PORT=${PORT:-3000}
+      - DATA_DIR=/app/data
+    env_file:
+      - path: ./.env
+        required: false
+    volumes:
+      - ./data:/app/data
+      # Optional: mount local HTTPS certificates (key.pem + cert.pem) for Plaid OAuth
+      # - ./certs:/app/certs:ro
+      # Optional: mount a folder for "Sync from Downloads" CSV auto-import
+      # - ${HOME}/Downloads:/downloads:ro

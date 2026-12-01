@@ -1,0 +1,20 @@
+{
+  "description": "Self-hostable budgeting app — portable rebuild with Plaid sync via your own credentials.",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "budgeting-app-selfhosted",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --workspace=client",
+    "import": "node scripts/import.js",
+    "start": "node server/src/index.js",
+    "make-fixture": "node scripts/make-fixture.js"
+  },
+  "version": "1.0.0",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "type": "module"
+}

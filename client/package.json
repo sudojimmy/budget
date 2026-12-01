@@ -1,0 +1,1 @@
+{"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","react-plaid-link":"^4.2.0"},"devDependencies":{"@tailwindcss/vite":"^4.3.3","@vitejs/plugin-react":"^4.3.4","tailwindcss":"^4.3.3","vite":"^6.0.0"},"name":"budgeting-app-client","private":true,"scripts":{"build":"vite build","dev":"vite"},"type":"module","version":"1.0.0"}

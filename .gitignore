@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+
+# Local SQLite database & personal data exports
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Environment secrets & credentials
+.env
+.env.*
+!.env.example
+
+# Local TLS certificates & private keys
+certs/
+*.pem
+*.key
+*.crt
+
+# Logs & OS files
+*.log
+.DS_Store
